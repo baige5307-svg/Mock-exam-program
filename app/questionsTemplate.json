@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "question_en": "Which of the following is a single choice question?",
+    "question_cn": "以下哪一个是单选题？",
+    "options_cn": [
+      "A. 这是一个单选题",
+      "B. 这是一个多选题",
+      "C. 这是干扰项",
+      "D. 这也是干扰项"
+    ],
+    "answer": "A",
+    "explanation": "解析：题目明确指出是单选题，因此只能选一个选项。A选项符合题意。"
+  },
+  {
+    "id": 2,
+    "question_en": "What are the main benefits of Agile? (Multi-select)",
+    "question_cn": "敏捷的主要优势有哪些？(多选)",
+    "options_cn": [
+      "A. 快速交付价值",
+      "B. 适应变化",
+      "C. 严格的文档控制",
+      "D. 客户参与"
+    ],
+    "answer": "ABD",
+    "explanation": ""
+  }
+]

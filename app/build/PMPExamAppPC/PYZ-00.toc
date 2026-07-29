@@ -1,4 +1,4 @@
-('D:\\PyProgram\\PMPExamApp\\exam\\app\\build\\PMPExamAppPC\\PYZ-00.pyz',
+('D:\\PyProgram\\PMPExamApp\\exam\\app\\build\\PMPExamAppPc\\PYZ-00.pyz',
  [('PyQt5',
    'D:\\PyProgram\\PMPExamApp\\exam\\.venv\\Lib\\site-packages\\PyQt5\\__init__.py',
    'PYMODULE'),

@@ -1,0 +1,1304 @@
+[
+  {
+    "id": 610,
+    "question_en": "A scrum master noticed that one of the team members is afraid to ask questions, does not like to collaborate with other team members, and avoids taking responsibility for their actions. What is the most likelyreason that would cause a team member to behave that way?",
+    "question_cn": "Scrum Master注意到一名团队成员害怕提问，不喜欢与其他团队成员协作，并避免为自己的行为承担责任。最可能导致团队成员如此行为的原因是什么？",
+    "options_cn": [
+      "A. 害怕冲突",
+      "B. 缺乏技术技能",
+      "C. 公司文化",
+      "D. 缺乏经验"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“Scrum Master注意到一名团队成员害怕提问，不喜欢与其他团队成员协作，并避免为自己的行为承担责任。最可能导致团队成员如此行为的原因是什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 611,
+    "question_en": "A project defined to be executed in four months is divided into eight iterations. During its first retrospective, the team realizes that only one member has experience doing a key project requirement.What should the project manager do?",
+    "question_cn": "一个计划在四个月内执行的项目分为八个迭代。在第一次回顾中，团队意识到只有一名成员有执行关键项目需求的经验。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 要求发起人增加有需要经验的团队成员。",
+      "B. 要求发起人为团队提供培训课程。",
+      "C. 邀请该团队成员在下一次回顾中分享经验。",
+      "D. 在团队内计划知识分享会议。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个计划在四个月内执行的项目分为八个迭代。在第一次回顾中，团队意识到只有一名成员有执行关键项目需求的经验。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 612,
+    "question_en": "A project manager was approached by an executive who indicated interest in starting a new project for their business line. Several years ago, similar projects were implemented and were very successful. Theexecutive is willing to be a project sponsor; however, the executive does not know that the former project team included a key technical position that, historically, has been difficult to obtain.What should the project manager do?",
+    "question_cn": "一位高管找到项目经理，表示有兴趣为他们的业务线启动一个新项目。几年前，类似项目被实施并且非常成功。该高管愿意担任项目发起人；然而，高管不知道前项目团队包括一个历史上难以获得的关键技术岗位。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 查阅经验教训数据库获取先前类似项目的指导。",
+      "B. 搜索员工数据库编制各业务单元的候选人名单。",
+      "C. 与高管会面解释项目的独特需求。",
+      "D. 联系之前项目经理和职能经理寻求指导。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一位高管找到项目经理，表示有兴趣为他们的业务线启动一个新项目。几年前，类似项目被实施并且非常成功。该高管愿意担任项目发起人；然而，高管不知道前项目团队包括一个历”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 613,
+    "question_en": "A project manager is leading a project that has multiple deliverables in parallel stages. The deliverables have their own independent benefits and can be executed simultaneously or in succession. Theresources to perform the tasks for the deliverables are the same.Which strategy should the project manager use?",
+    "question_cn": "项目经理正在领导一个有多个并行阶段交付成果的项目。这些交付成果有各自独立的收益，可以同时或按顺序执行。执行交付成果任务的资源是相同的。项目经理应使用哪种策略？",
+    "options_cn": [
+      "A. 根据交付成果对组织的价值进行优先级排序。",
+      "B. 询问所有相关方他们喜欢先完成哪个交付成果。",
+      "C. 同时执行所有交付成果以一起交付所有项目价值。",
+      "D. 先执行最简单的交付成果以提高团队士气。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在领导一个有多个并行阶段交付成果的项目。这些交付成果有各自独立的收益，可以同时或按顺序执行。执行交付成果任务的资源是相同的。项目经理应使用哪种策略？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 614,
+    "question_en": "During a review meeting, a team member informs the project manager about a recent regulation that requires a dual-verification process in the software. The project manager submits a version of the softwarethat the project team created. However, the product sponsor strongly insists that there should be no updates to the software.What should the project manager do?",
+    "question_cn": "在审查会议中，一名团队成员通知项目经理一项最近的法规要求软件采用双重验证流程。项目经理提交了项目团队创建的软件版本。然而，产品发起人强烈坚持不应更新软件。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 按原样发布软件并启动新项目来交付新需求。",
+      "B. 通知团队发起人决定拒绝任何变更并按原样发布软件。",
+      "C. 在不通知发起人的情况下将新需求包含在下一次迭代中。",
+      "D. 收集法规需求并遵循变更控制流程。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在审查会议中，一名团队成员通知项目经理一项最近的法规要求软件采用双重验证流程。项目经理提交了项目团队创建的软件版本。然而，产品发起人强烈坚持不应更新软件。项目经”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 615,
+    "question_en": "A project manager was appointed to lead an already approved project. While reviewing the benefits management plan, the project manager finds out that the information about the forecasted value of theproject may not be accurate.What should the project manager do?",
+    "question_cn": "项目经理被任命领导一个已获批的项目。在审查收益管理计划时，项目经理发现关于项目预测价值的信息可能不准确。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 在项目收益信息不准确时制定范围替代方案以实现预测的项目价值。",
+      "B. 与项目发起人和关键相关方会面确认预测项目价值信息是否准确。",
+      "C. 要求组织取消项目，因为项目经理无法确认项目将交付预测价值。",
+      "D. 无论预测价值信息是否正确，都继续执行项目，因为项目已获批。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理被任命领导一个已获批的项目。在审查收益管理计划时，项目经理发现关于项目预测价值的信息可能不准确。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 616,
+    "question_en": "During a review meeting, a team member informs the project manager about a recent regulation that requires a dual-verification process in the software. The project manager submits a version of the softwarethat the project team created. However, the product sponsor strongly insists that there should be no updates to the software.What should the project manager do?",
+    "question_cn": "在审查会议中，一名团队成员通知项目经理一项最近的法规要求软件采用双重验证流程。项目经理提交了项目团队创建的软件版本。然而，产品发起人强烈坚持不应更新软件。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 按原样发布软件并启动新项目来交付新需求。",
+      "B. 通知团队发起人决定拒绝任何变更并按原样发布软件。",
+      "C. 在不通知发起人的情况下将新需求包含在下一次迭代中。",
+      "D. 收集法规需求并遵循变更控制流程。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在审查会议中，一名团队成员通知项目经理一项最近的法规要求软件采用双重验证流程。项目经理提交了项目团队创建的软件版本。然而，产品发起人强烈坚持不应更新软件。项目经”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 617,
+    "question_en": "All activities for Project A are ahead of schedule, except for one activity that is on the critical path. The resource manager is requesting that the team members join Project B, which is an important project in theorganization that is behind schedule.What should the project manager do?",
+    "question_cn": "项目A的所有活动都提前于进度，除了一项在关键路径上的活动。资源经理要求团队成员加入项目B，这是组织中一个进度落后的重要项目。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 保留项目A的团队成员并按承诺完成计划活动。",
+      "B. 释放项目A中不在关键路径活动上工作的团队成员。",
+      "C. 同意将所有团队成员重新分配到项目B，因为其重要性。",
+      "D. 要求相关方暂停项目A，因为项目B更重要。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目A的所有活动都提前于进度，除了一项在关键路径上的活动。资源经理要求团队成员加入项目B，这是组织中一个进度落后的重要项目。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 618,
+    "question_en": "A project manager assigned to manage the build of a new hydropower plant was given an analysis to determine regulatory, safety, and security issues. The analysis indicated that some of the features toachieve compliance may be hard to implement. The stakeholders' opinions about the importance of compliance are different and not well argued.What should the project manager do next?",
+    "question_cn": "被指派管理新水电站建设的项目经理收到了一份分析，以确定法规、安全和安保问题。分析表明一些达成合规的功能可能难以实施。相关方对合规重要性的意见不同且不够有据。项目经理接下来应该怎么做？",
+    "options_cn": [
+      "A. 将合规方面的顾虑上报给发起人。",
+      "B. 提高相关方意识。",
+      "C. 审查相关方参与计划。",
+      "D. 优化期望与项目目标之间的一致性。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“被指派管理新水电站建设的项目经理收到了一份分析，以确定法规、安全和安保问题。分析表明一些达成合规的功能可能难以实施。相关方对合规重要性的意见不同且不够有据。项目”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 619,
+    "question_en": "An agile project has completed several iterations. The project manager has been asked to participate in a meeting with the executive functional manager, who is a company leader and the product owner'ssupervisor. The executive functional manager wants to know about the project deliverables.What should the project manager focus on for the required meeting?",
+    "question_cn": "一个敏捷项目已完成了几个迭代。项目经理被要求参加与执行职能经理的会议，该经理是公司领导且是产品负责人的主管。执行职能经理想了解项目交付成果。项目经理应为该会议关注什么？",
+    "options_cn": [
+      "A. 审查团队绩效指标",
+      "B. 审查燃尽图和待办列表",
+      "C. 演示实际可用的产品",
+      "D. 分析各迭代的项目绩效"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个敏捷项目已完成了几个迭代。项目经理被要求参加与执行职能经理的会议，该经理是公司领导且是产品负责人的主管。执行职能经理想了解项目交付成果。项目经理应为该会议关”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 620,
+    "question_en": "A project manager is leading a digital transformation project in a large geographically distributed organization. During the execution phase, the project team noticed that the organization's employees and headsof departments have different perceptions and expectations of the project and its outcome. The project manager is afraid that it may impact the project's success.Which two things can the project manager do to resolve this issue? (Choose two)",
+    "question_cn": "项目经理正在领导一个大型地理分布组织的数字化转型项目。在执行阶段，项目团队注意到组织员工和部门负责人对项目及其结果有不同的看法和期望。项目经理担心这可能影响项目的成功。项目经理可以做哪两件事来解决这个问题？（选择两项）",
+    "options_cn": [
+      "A. 分享项目目标以确保被正确理解。",
+      "B. 坚持面对面会议以了解真正的顾虑。",
+      "C. 按计划继续，因为这种情况在大型项目中很常见。",
+      "D. 促进相关方参与以改善沟通。",
+      "E. 与项目发起人讨论问题以高效处理。"
+    ],
+    "answer": "AD",
+    "explanation": "正确答案：AD。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在领导一个大型地理分布组织的数字化转型项目。在执行阶段，项目团队注意到组织员工和部门负责人对项目及其结果有不同的看法和期望。项目经理担心这可能影响项目”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 621,
+    "question_en": "A project is starting with a team that is located all over the world. None of the team members have worked together before. The project goal is ambitious with an aggressive timeline.What should the project manager do?",
+    "question_cn": "一个项目即将启动，团队遍布全球。团队成员以前从未一起工作过。项目目标雄心勃勃，时间线紧迫。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 组织虚拟会议让团队尽快开始规划。",
+      "B. 请求财务支持建立团队的面对面会议。",
+      "C. 安排季度面对面会议以增强团队关系。",
+      "D. 为团队创建虚拟空间以促进协作。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目即将启动，团队遍布全球。团队成员以前从未一起工作过。项目目标雄心勃勃，时间线紧迫。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 622,
+    "question_en": "At the beginning of a project, a project manager is asked to provide human resources (HR) with an evaluation of every team member's performance. This evaluation will be delivered at the end of the project.How should the project manager approach this request?",
+    "question_cn": "在项目开始时，项目经理被要求向人力资源(HR)提供每个团队成员绩效的评估。该评估将在项目结束时提交。项目经理应如何处理这个请求？",
+    "options_cn": [
+      "A. 在项目结束时与HR会面并提供每个团队成员绩效的保密评估。",
+      "B. 建立一套客观可衡量的绩效指标来评估团队成员并与团队分享。",
+      "C. 基于完成的项目是否实现了预期目标来评估项目团队成员的绩效。",
+      "D. 询问项目团队希望如何被评估，并使用这些标准与HR分享结果。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在项目开始时，项目经理被要求向人力资源(HR)提供每个团队成员绩效的评估。该评估将在项目结束时提交。项目经理应如何处理这个请求？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 623,
+    "question_en": "A project has completed the first phase. During the lessons learned meeting, the project manager reported that the project was successful because it was on time, on budget, and on scope. The sponsorobjected and said that other project benefits, such as cost reduction of the product and system response time, were not achieved.What may have caused this situation?",
+    "question_cn": "一个项目已完成第一阶段。在经验教训会议中，项目经理报告项目成功，因为它按时、按预算、按范围完成。发起人反对并表示其他项目收益，如产品成本降低和系统响应时间，未能实现。什么可能导致这种情况？",
+    "options_cn": [
+      "A. 验收标准未被准确定义。",
+      "B. 变更控制计划未被项目经理遵循。",
+      "C. 收益本应在组织层面管理。",
+      "D. 这些项目未出现在项目管理计划中。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目已完成第一阶段。在经验教训会议中，项目经理报告项目成功，因为它按时、按预算、按范围完成。发起人反对并表示其他项目收益，如产品成本降低和系统响应时间，未能”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 624,
+    "question_en": "An email arrives shortly after the beginning of a sprint. It is from a key project stakeholder who is unfamiliar with agile approaches and has a serious complaint about future work that has been scheduled. Thestakeholder is insisting that a future work package be removed from the backlog entirely, claiming that it is unnecessary.What should the project manager do?",
+    "question_cn": "在迭代开始后不久收到一封电子邮件。邮件来自一位不熟悉敏捷方法的关键项目相关方，对已安排的未来工作有严重投诉。该相关方坚称应完全从待办列表中移除一个未来的工作包，声称它是不必要的。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 在每日站会上处理相关方的请求并征求团队意见。",
+      "B. 邀请相关方参加待办列表细化会议讨论其请求。",
+      "C. 在下一次回顾会议中讨论相关方的请求。",
+      "D. 修改待办列表以适应相关方的请求。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在迭代开始后不久收到一封电子邮件。邮件来自一位不熟悉敏捷方法的关键项目相关方，对已安排的未来工作有严重投诉。该相关方坚称应完全从待办列表中移除一个未来的工作包，”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 625,
+    "question_en": "A project manager is leading a project that provides deliverables in multiple countries, each with its unique legalities. What should the project manager do first?",
+    "question_cn": "项目经理正在领导一个在多个国家提供交付成果的项目，每个国家都有独特的法律规定。项目经理应该首先做什么？",
+    "options_cn": [
+      "A. 创建包含每个国家需求的合规矩阵。",
+      "B. 审查特定于每个国家的交付成果的潜在风险。",
+      "C. 清楚了解每个国家的合规要求。",
+      "D. 审查在那些国家类似项目的经验教训。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在领导一个在多个国家提供交付成果的项目，每个国家都有独特的法律规定。项目经理应该首先做什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 626,
+    "question_en": "A project is replacing a legacy financial application. A senior financial accountant is the only one who understands the financial system used, and there is no documentation on the accounting software availablefor reference in the company. This accountant is close to retirement.What should the project manager do?",
+    "question_cn": "一个项目正在替换遗留财务应用程序。一位高级财务会计是唯一了解所使用财务系统的人，公司没有关于会计软件的文档可供参考。这位会计师即将退休。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 创建模板来捕获知识并跟踪进度。",
+      "B. 在房间里组织整个项目团队的培训课程。",
+      "C. 为整个项目团队组织外部培训课程。",
+      "D. 准备详细的包含主题和日期的知识转移计划。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目正在替换遗留财务应用程序。一位高级财务会计是唯一了解所使用财务系统的人，公司没有关于会计软件的文档可供参考。这位会计师即将退休。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 627,
+    "question_en": "A project manager is leading the company's first project using an iterative approach. Even though the project is completing deliverables, there is a perception that the project is not delivering the expected value.What should the project manager do?",
+    "question_cn": "项目经理正在领导公司第一个使用迭代方法的项目。尽管项目正在完成交付成果，但有一种观念认为项目没有交付预期价值。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 要求发起人提交变更请求改用预测型方法。",
+      "B. 计算成本绩效指数(CPI)来展示项目健康状况。",
+      "C. 解释说项目收益将在项目结束时实现。",
+      "D. 与项目发起人审查已定义的业务文件。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在领导公司第一个使用迭代方法的项目。尽管项目正在完成交付成果，但有一种观念认为项目没有交付预期价值。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 628,
+    "question_en": "A project has been executed according to plan. However, the project plan is at risk if an external task is not completed within the next week. The customer is dissatisfied and makes the project leaderaccountable for this situation.What could the project leader have done differently?",
+    "question_cn": "一个项目按计划执行。然而，如果一个外部任务在下周内未完成，项目计划将面临风险。客户不满意，使项目负责人为此情况负责。项目负责人本可以怎样做得不同？",
+    "options_cn": [
+      "A. 实施监控系统",
+      "B. 参加每日团队会议",
+      "C. 尽早管理依赖关系",
+      "D. 确保团队自管理"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目按计划执行。然而，如果一个外部任务在下周内未完成，项目计划将面临风险。客户不满意，使项目负责人为此情况负责。项目负责人本可以怎样做得不同？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 629,
+    "question_en": "A project manager is having difficulty obtaining approval of the proect requirements because there is a misunderstanding among the proiect stakeholders.This issue is putting the proiect schedule at risk。What three things should the project manager do to reduce the misunderstanding between stakeholders? (Choose 3)",
+    "question_cn": "项目经理难以获得项目需求的批准，因为项目相关方之间存在误解。这个问题使项目进度面临风险。项目经理应做哪三件事来减少相关方之间的误解？（选择3项）",
+    "options_cn": [
+      "A. 对文化和个人差异的意识",
+      "B. 进行积极倾听",
+      "C. 审查团队章程",
+      "D. 识别风险来源",
+      "E. 举行团队建设活动"
+    ],
+    "answer": "ABD",
+    "explanation": "正确答案：ABD。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理难以获得项目需求的批准，因为项目相关方之间存在误解。这个问题使项目进度面临风险。项目经理应做哪三件事来减少相关方之间的误解？（选择3项）”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 630,
+    "question_en": "An organization is using a hybrid delivey approach for a complex project, In the iteration review, a subject matter expert (SME) informed the team that new legislation will be pubished in a few months。&nbsp;What should the project manager do?",
+    "question_cn": "一个组织正在对一个复杂项目使用混合交付方法。在迭代审查中，一位主题专家(SME)通知团队几个月后将发布新立法。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 要求SME在回顾后提供细节。",
+      "B. 在下一次迭代规划中讨论变更。",
+      "C. 在下一次发布规划中讨论变更。",
+      "D. 要求SME在下一次每日站会中提供细节。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个组织正在对一个复杂项目使用混合交付方法。在迭代审查中，一位主题专家(SME)通知团队几个月后将发布新立法。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 631,
+    "question_en": "In the daily standup, one team member said that an identified blocker was another team member. This other team member has not released the code to continue with the development for several days. Eachtime someone asks about the status, the team member does not provide any forecasted time for their task completion.What should the project manager do?",
+    "question_cn": "在每日站会中，一名团队成员说一个识别的阻碍是另一名团队成员。这另一名团队成员几天没有发布代码以继续开发。每次有人询问状态时，该团队成员不提供任何任务完成的预计时间。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 招聘主题专家(SME)以避免未来这些瓶颈。",
+      "B. 更详细地阐述并在回顾中再次讨论问题。",
+      "C. 隔离该团队成员使其不间断地编写代码。",
+      "D. 与该团队成员一对一会议识别延迟的根本原因。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在每日站会中，一名团队成员说一个识别的阻碍是另一名团队成员。这另一名团队成员几天没有发布代码以继续开发。每次有人询问状态时，该团队成员不提供任何任务完成的预计时”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 632,
+    "question_en": "During the initiation phase, a sponsor recommends that all team members should be colocated. Some of the team members need a significant amount of time to commute, and there is no office spaceavailable.What should the project manager do?",
+    "question_cn": "在启动阶段，发起人建议所有团队成员应该同地办公。一些团队成员需要大量通勤时间，且没有可用的办公空间。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 将项目团队同地办公，因为这是发起人的要求。",
+      "B. 评估同地办公项目团队的业务收益。",
+      "C. 将此记录为风险，因为同地办公团队将需要额外成本。",
+      "D. 将项目团队同地办公，因为这将提高效率。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在启动阶段，发起人建议所有团队成员应该同地办公。一些团队成员需要大量通勤时间，且没有可用的办公空间。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 633,
+    "question_en": "A project is on its second iteration out of eight. During the iteration review, a user noticed a compliance requirement that was missing from the scope.What should the project manager do?",
+    "question_cn": "一个项目正在进行八个迭代中的第二个。在迭代审查中，用户注意到范围中缺少了一项合规要求。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 要求产品负责人评估并更新产品待办列表。",
+      "B. 更新产品待办列表并上报给项目发起人。",
+      "C. 将法规要求包含在下一次迭代的待办列表中。",
+      "D. 将法规要求包含在当前迭代的待办列表中。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目正在进行八个迭代中的第二个。在迭代审查中，用户注意到范围中缺少了一项合规要求。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 634,
+    "question_en": "A project manager is tracking an infrastructure project that is dependent on third-party components. The team learned that some of the key third-party components are no longer being manufactured orsupported. Upon an initial review, this would significantly delay the schedule and increase the budget.What should the project manager do?",
+    "question_cn": "项目经理正在跟踪一个依赖第三方组件的基础设施项目。团队了解到一些关键第三方组件不再生产或支持。初步审查表明这将显著延迟进度并增加预算。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 探索其他服务提供商。",
+      "B. 更新风险登记册。",
+      "C. 召开与团队的审查。",
+      "D. 将问题上报给项目发起人。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在跟踪一个依赖第三方组件的基础设施项目。团队了解到一些关键第三方组件不再生产或支持。初步审查表明这将显著延迟进度并增加预算。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 635,
+    "question_en": "During a planning session, the development team and the product owner are arguing about the effort needed to deliver a specific feature in a software development project. The product owner says that thefeature can be developed in one week, whereas the team estimates that it will take at least two weeks. After several hours of discussion, they have not reached an agreement.What should the project lead do?",
+    "question_cn": "在规划会议中，开发团队和产品负责人就软件开发项目中交付特定功能所需的工作量争论。产品负责人说该功能可以在一周内开发，而团队估算至少需要两周。经过几小时讨论，他们未达成一致。项目负责人应该怎么做？",
+    "options_cn": [
+      "A. 决定时间估算应该是多少并继续规划会议。",
+      "B. 要求项目团队接受较短的估算，因为与产品负责人保持良好关系很重要。",
+      "C. 教育产品负责人项目团队成员是最适合评估工作量的群体。",
+      "D. 向相关方沟通项目必须延迟两周。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在规划会议中，开发团队和产品负责人就软件开发项目中交付特定功能所需的工作量争论。产品负责人说该功能可以在一周内开发，而团队估算至少需要两周。经过几小时讨论，他们”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 636,
+    "question_en": "A team is assigned to a new effort that involves various stakeholders in the organization who are known to be very demanding. While the team has no concerns over developing the product, there is a concernabout how to support these stakeholders.What should the project manager do?",
+    "question_cn": "一个团队被分配到一个涉及组织中各种以要求苛刻著称的相关方的新项目。虽然团队对开发产品没有顾虑，但对如何支持这些相关方有担忧。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 与团队合作更新沟通计划。",
+      "B. 与团队合作制定新的治理模型。",
+      "C. 与团队合作了解相关方需求。",
+      "D. 与团队合作制定新的相关方报告。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个团队被分配到一个涉及组织中各种以要求苛刻著称的相关方的新项目。虽然团队对开发产品没有顾虑，但对如何支持这些相关方有担忧。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 637,
+    "question_en": "A project manager has been assigned to take over a problematic project from which the former project manager had just resigned. Data from the field of work has consistently shown a major variance from theplan metrics as recorded in the project management plan.What should the project manager do next?",
+    "question_cn": "项目经理被指派接管一个有问题项目，前任项目经理刚刚辞职。工作领域的数据一直显示与项目管理计划中记录的指标存在重大偏差。项目经理接下来应该怎么做？",
+    "options_cn": [
+      "A. 分析数据捕获所有问题。",
+      "B. 将所有数据记录在问题日志中。",
+      "C. 生成工作绩效报告。",
+      "D. 执行综合管理控制。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理被指派接管一个有问题项目，前任项目经理刚刚辞职。工作领域的数据一直显示与项目管理计划中记录的指标存在重大偏差。项目经理接下来应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 638,
+    "question_en": "A project manager is reviewing the team's Kanban board for an iteration with 16 tasks in progress. All the tasks are equally sized with an estimate of 8 man-hours of effort needed to complete each task. Theteam is made up of five cross-functional members. The normal working calendar is 8 hours per day; however, two of the team members will only work at 50% capacity. The project manager has a maximum ofone week to deliver these tasks in progress due to government regulations.Will the project manager meet this objective?",
+    "question_cn": "项目经理正在审查团队看板，一个迭代有16个进行中的任务。所有任务大小相同，估算每个任务需要8个工时完成。团队由五名跨职能成员组成。正常工作日历每天8小时；然而，两名团队成员只能以50%的能力工作。由于政府法规，项目经理最多有一周时间交付这些进行中的任务。项目经理会达到这个目标吗？",
+    "options_cn": [
+      "A. 是，根据估算需要5个工作日完成这些任务。",
+      "B. 否，根据估算需要7天完成所有这些任务。",
+      "C. 否，根据估算需要6天完成所有这些任务。",
+      "D. 是，根据估算需要4个工作日完成这些任务。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在审查团队看板，一个迭代有16个进行中的任务。所有任务大小相同，估算每个任务需要8个工时完成。团队由五名跨职能成员组成。正常工作日历每天8小时；然而，”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 639,
+    "question_en": "A company is running a large critical agricultural project that will affect its current business position. The global market has been changing drastically, and the changes have affected the project's planned budget baselines.What should the project manager do?",
+    "question_cn": "一家公司正在运营一个将影响其当前业务地位的大型关键农业项目。全球市场一直在剧烈变化，这些变化影响了项目的计划预算基线。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 创建包含项目预期结果的报告给项目发起人并请求支持。",
+      "B. 进行分析以估算未来挑战并与指导委员会审查。",
+      "C. 暂停项目并释放项目资源直到全球市场稳定。",
+      "D. 指派有能力项目资源密切跟踪全球市场进展。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一家公司正在运营一个将影响其当前业务地位的大型关键农业项目。全球市场一直在剧烈变化，这些变化影响了项目的计划预算基线。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 640,
+    "question_en": "A project manager is leading a project that includes several organizations with unique corporate cultures. These diverse corporate cultures are affecting project expectations. The varying expectations often lead to conflicts, which often require the project manager's involvement.What should the project manager do first to evaluate the cultural differences within the organizations?",
+    "question_cn": "项目经理正在领导一个包含多个拥有独特企业文化的组织的项目。这些多元企业文化正在影响项目期望。不同的期望经常导致冲突，往往需要项目经理的介入。项目经理首先应如何评估组织内的文化差异？",
+    "options_cn": [
+      "A. 建立概率和影响矩阵并规划应对标准。",
+      "B. 忽略这种情况，因为它没有阻碍项目交付成果。",
+      "C. 将问题上报给项目发起人并寻求指导。",
+      "D. 在各组织之间制定联合政策。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在领导一个包含多个拥有独特企业文化的组织的项目。这些多元企业文化正在影响项目期望。不同的期望经常导致冲突，往往需要项目经理的介入。项目经理首先应如何评”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 641,
+    "question_en": "A project manager is happy to have a motivated, highly talented team working together in a cheerful atmosphere. However, many members of the team are distracted by their telephones during meetings, showup late, or interrupt one another by telling jokes.What should the project manager do first?",
+    "question_cn": "项目经理很高兴拥有一支积极、才华横溢的团队在愉快的氛围中协作。然而，许多团队成员在会议中因电话分心、迟到或讲笑话互相打断。项目经理应该首先做什么？",
+    "options_cn": [
+      "A. 单独与造成干扰的团队成员沟通。",
+      "B. 要求团队讨论过去项目中令人沮丧的会议经历。",
+      "C. 用金钱准时奖励激励团队成员。",
+      "D. 在下一次会议中提醒团队基本规则。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理很高兴拥有一支积极、才华横溢的团队在愉快的氛围中协作。然而，许多团队成员在会议中因电话分心、迟到或讲笑话互相打断。项目经理应该首先做什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 642,
+    "question_en": "During the initial stage of a project, the team estimated activities for the next iteration in story points. It was agreed that each story point would be assumed to be equal to one day of effort during projectexecution. There are some activities estimated as two story points and others estimated as 100 story points.What should the project manager ask the team to do next?",
+    "question_cn": "在项目初始阶段，团队以下一个迭代的活动故事点进行估算。约定每个故事点假设等于项目执行期间一天的工作量。有些活动估算为两个故事点，有些估算为100个故事点。项目经理应要求团队接下来做什么？",
+    "options_cn": [
+      "A. 执行较小估算的活动。",
+      "B. 协商使估算变小。",
+      "C. 调整故事点大小。",
+      "D. 将较大活动分解为较小的活动。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在项目初始阶段，团队以下一个迭代的活动故事点进行估算。约定每个故事点假设等于项目执行期间一天的工作量。有些活动估算为两个故事点，有些估算为100个故事点。项目经”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 643,
+    "question_en": "A compliance manager announces a new policy issued by the government that may impact project development.&nbsp;How should the project manager respond?",
+    "question_cn": "合规经理宣布了政府发布的一项可能影响项目开发的新政策。项目经理应如何回应？",
+    "options_cn": [
+      "A. 通过将政策纳入流程来最大化交付。",
+      "B. 分析导致新政策出台的情况。",
+      "C. 按先前批准的项目计划继续项目执行。",
+      "D. 处理由于该政策对项目的任何阻碍并解决它们。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“合规经理宣布了政府发布的一项可能影响项目开发的新政策。项目经理应如何回应？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 644,
+    "question_en": "A project manager forms a new virtual project team that will be leading the project subcontractors in various countries. The project manager notices that each of the team members comes from a differentculture.Which action should the project manager take to increase team cohesiveness?",
+    "question_cn": "项目经理组建了一个新的虚拟项目团队，该团队将领导各国的项目分包商。项目经理注意到每个团队成员来自不同的文化。项目经理应采取什么行动来增强团队凝聚力？",
+    "options_cn": [
+      "A. 要求每个团队成员每年至少参加两次面对面会议。",
+      "B. 赋权团队并强调项目经理对他们的信任。",
+      "C. 执行轮换派遣，团队成员在每个国家停留一定时间。",
+      "D. 安排每周虚拟会议让团队成员交流他们的文化。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理组建了一个新的虚拟项目团队，该团队将领导各国的项目分包商。项目经理注意到每个团队成员来自不同的文化。项目经理应采取什么行动来增强团队凝聚力？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 645,
+    "question_en": "A project is on its second iteration out of eight. After some daily meetings, the project manager notices that one team member is always directing the meeting. The team is not comfortable with the situation and,as a result, the activities are blocked.What should the project manager do?",
+    "question_cn": "一个项目正在进行八个迭代中的第二个。经过几次每日会议，项目经理注意到一名团队成员总是在主导会议。团队对此情况感到不舒服，结果活动被阻塞。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 与该团队成员会面展示其行为的影响。",
+      "B. 更新风险登记册并定义应急计划。",
+      "C. 主持每日会议帮助团队感到更舒适。",
+      "D. 进行帮助团队改善互动的会议。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目正在进行八个迭代中的第二个。经过几次每日会议，项目经理注意到一名团队成员总是在主导会议。团队对此情况感到不舒服，结果活动被阻塞。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 646,
+    "question_en": "A project manager recently learned there has been significant gold plating of the deliverables. This has raised concern within the organization's executive leadership team.What should the project manager do?",
+    "question_cn": "项目经理最近了解到交付成果出现了显著的镀金(gold plating)现象。这引起了组织执行领导团队的担忧。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 进行审查会议确保风险登记册准确。",
+      "B. 让项目团队参与为所需交付成果开发最小可行产品(MVP)。",
+      "C. 审查项目记录确定谁批准了镀金。",
+      "D. 向发起人简要介绍每个交付成果的状态，解释镀金为何必要。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理最近了解到交付成果出现了显著的镀金(gold plating)现象。这引起了组织执行领导团队的担忧。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 647,
+    "question_en": "A project manager is meeting with the customer's management team to consider a system upgrade project. During the business planning meeting, the customer asks the project manager how to measure theresult of the project.What advice should the project manager give?",
+    "question_cn": "项目经理正在与客户管理团队会面考虑系统升级项目。在业务规划会议中，客户询问项目经理如何衡量项目结果。项目经理应给出什么建议？",
+    "options_cn": [
+      "A. 考虑财务价值收益作为衡量标准，因为这是可量化的金额。",
+      "B. 承认升级可能不会带来即时回报，可能不值得做。",
+      "C. 认识到由于项目结果带来的收益，如潜在效率提升或风险降低。",
+      "D. 使用敏捷方法以便在升级的每个迭代中实现即时项目收益。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在与客户管理团队会面考虑系统升级项目。在业务规划会议中，客户询问项目经理如何衡量项目结果。项目经理应给出什么建议？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 648,
+    "question_en": "A project manager is assigned to an analysis project for a customer. The project manager needs to keep the performance of the team a step ahead of the estimated delivery schedules.What should the project manager do to impact the sprint cycles going forward on the project?",
+    "question_cn": "项目经理被分配到一个客户分析项目。项目经理需要使团队绩效领先于估算的交付计划。项目经理应如何影响项目未来的迭代周期？",
+    "options_cn": [
+      "A. 建设团队能力以改善迭代周期并提供每周趋势报告。",
+      "B. 聘请项目管理专家向团队解释如何在迭代周期中快速工作。",
+      "C. 培训团队分析数据并在计划内完成用户故事。",
+      "D. 与团队合作如何仅关注预先沟通的项目结果。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理被分配到一个客户分析项目。项目经理需要使团队绩效领先于估算的交付计划。项目经理应如何影响项目未来的迭代周期？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 649,
+    "question_en": "A project team is reviewing the project business document for a phase-gate session and discovers that the benefits need to be validated by the project sponsor. Unfortunately, the project sponsor was recentlychanged, and the new sponsor does not seem to be supportive.What should the project manager do to address this situation?",
+    "question_cn": "项目团队正在为阶段关口会议审查项目业务文件，发现收益需要由项目发起人验证。不幸的是，项目发起人最近换了，新发起人似乎不支持。项目经理应如何处理这种情况？",
+    "options_cn": [
+      "A. 将管理层变更识别为风险并添加到风险登记册。",
+      "B. 安排与项目发起人的讨论并澄清项目业务文件。",
+      "C. 安排与项目发起人的一对一会议以获得他们对项目收益的认同。",
+      "D. 通知并上报给高级管理团队并请求他们采取行动。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目团队正在为阶段关口会议审查项目业务文件，发现收益需要由项目发起人验证。不幸的是，项目发起人最近换了，新发起人似乎不支持。项目经理应如何处理这种情况？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 650,
+    "question_en": "A company is set to execute a project across different localities and countries. Right before execution, a press release from one of the impacted communities expresses disapproval of the project.What should the project manager do first?",
+    "question_cn": "一家公司将在不同地区和多个国家执行一个项目。就在执行前，一个受影响社区的新闻稿表达了对项目的反对。项目经理应该首先做什么？",
+    "options_cn": [
+      "A. 让所有关键相关方参与，将项目目标与社区期望对齐。",
+      "B. 更新相关方沟通计划以确保社区始终知情。",
+      "C. 联系政府获取他们的支持和影响力以让社区参与。",
+      "D. 将社区声明作为新风险纳入项目风险登记册。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一家公司将在不同地区和多个国家执行一个项目。就在执行前，一个受影响社区的新闻稿表达了对项目的反对。项目经理应该首先做什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 651,
+    "question_en": "A project is introducing a new technology that will be delivered by a globally distributed team. The technology is expensive, and the overall cost of the project is extremely high.What should the project manager do?",
+    "question_cn": "一个项目正在引入将由全球分布式团队交付的新技术。该技术昂贵，项目总体成本极高。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 实施数字协作工具。",
+      "B. 评估知识差距并解决。",
+      "C. 识别并记录所有风险和问题。",
+      "D. 制定详细的项目进度计划。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目正在引入将由全球分布式团队交付的新技术。该技术昂贵，项目总体成本极高。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 652,
+    "question_en": "A project is nearing the completion of a sprint when the product owner announces that a local regulator has banned part of the deliverable.&nbsp;What should the project manager do?",
+    "question_cn": "一个项目接近迭代完成时，产品负责人宣布当地监管机构已禁止了部分交付成果。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 进行迭代风险评估并分析挑战。",
+      "B. 向迭代待办列表添加更多有价项。",
+      "C. 完成迭代并寻求监管机构豁免。",
+      "D. 完成迭代，但不发布该交付成果。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目接近迭代完成时，产品负责人宣布当地监管机构已禁止了部分交付成果。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 653,
+    "question_en": "At an early stage in the execution phase of a predictive project, the team was reduced significantly to only a few members due to an organizational change. One of the team members suggested to deliver theproject with a different approach.What should the project manager do?",
+    "question_cn": "在预测型项目执行阶段的早期，由于组织变革，团队被大幅缩减到只有几名成员。一名团队成员建议用不同方法交付项目。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 将组织变更记录在问题日志中。",
+      "B. 开始使用燃尽图衡量变更影响。",
+      "C. 与团队评估组织变革的影响。",
+      "D. 考虑方法变更并与团队讨论。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在预测型项目执行阶段的早期，由于组织变革，团队被大幅缩减到只有几名成员。一名团队成员建议用不同方法交付项目。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 654,
+    "question_en": "An organizational policy requires project managers to carry out two audits per month: one for their own project and one for another project manager's project. After a recent audit review, team memberssuggested that it is not fair to have their deliverables audited by a peer.What should the project manager do to avoid this situation?",
+    "question_cn": "组织政策要求项目经理每月进行两次审计：一次对自己的项目，一次对另一个项目经理的项目。在最近的审计审查后，团队成员表示他们的交付成果被同行审计不公平。项目经理应如何避免这种情况？",
+    "options_cn": [
+      "A. 减少审计频率。",
+      "B. 要求组织提醒员工审计是要求。",
+      "C. 在范围管理计划中设定审计政策。",
+      "D. 用非正式会议代替审计。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“组织政策要求项目经理每月进行两次审计：一次对自己的项目，一次对另一个项目经理的项目。在最近的审计审查后，团队成员表示他们的交付成果被同行审计不公平。项目经理应如”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 655,
+    "question_en": "A company wants to show the commercial advantages of a product in a competitive market. They commissioned a project team to create a prototype. The team is building the prototype incrementally.What should the project manager set as a priority?",
+    "question_cn": "一家公司想在竞争市场中展示产品的商业优势。他们委托项目团队创建原型。团队正在增量式构建原型。项目经理应设置什么为优先？",
+    "options_cn": [
+      "A. 尽快交付业务价值。",
+      "B. 实施计划-执行-检查-行动(PDCA)循环。",
+      "C. 强调看板方法的使用。",
+      "D. 确保项目发起人知道进度计划。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一家公司想在竞争市场中展示产品的商业优势。他们委托项目团队创建原型。团队正在增量式构建原型。项目经理应设置什么为优先？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 656,
+    "question_en": "A key project team member had an accident and will be in the hospital for at least two months. The backlog items the team member was working on have been delayed since the team member was the onlyperson who knew how to complete them.What could the project manager have done to avoid this situation?",
+    "question_cn": "一名关键项目团队成员出了事故，将在医院至少住院两个月。该团队成员正在处理的待办项已延迟，因为该成员是唯一知道如何完成它们的人。项目经理本可以做什么来避免这种情况？",
+    "options_cn": [
+      "A. 将待办项分配给至少两名团队成员。",
+      "B. 为外部顾问预留应急预算。",
+      "C. 制定知识转移计划。",
+      "D. 识别此风险并定义风险应对计划。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一名关键项目团队成员出了事故，将在医院至少住院两个月。该团队成员正在处理的待办项已延迟，因为该成员是唯一知道如何完成它们的人。项目经理本可以做什么来避免这种情况”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 657,
+    "question_en": "Five project team members are working on a software development project. As the time line for the project is very tight, the members are working overtime to keep the project on schedule. Recently, twomembers submitted resignations.What should the project manager do?",
+    "question_cn": "五名项目团队成员正在从事一个软件开发项目。由于项目时间线非常紧，成员们正在加班以保持项目进度。最近，两名成员提交了辞职。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 立即启动招聘流程获取替代人员。",
+      "B. 上报给项目发起人并寻求进度延迟的批准。",
+      "C. 从第三方供应商获取有经验的额外资源。",
+      "D. 协助团队将任务重新分配给三名团队成员。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“五名项目团队成员正在从事一个软件开发项目。由于项目时间线非常紧，成员们正在加班以保持项目进度。最近，两名成员提交了辞职。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 658,
+    "question_en": "A project manager was notified about a new regulatory requirement that could impact the project schedule.&nbsp;What should the project manager do first?",
+    "question_cn": "项目经理被告知一项可能影响项目进度的新监管要求。项目经理应该首先做什么？",
+    "options_cn": [
+      "A. 查阅项目管理计划获取处理监管要求的指导。",
+      "B. 根据监管要求更新进度计划和项目风险登记册。",
+      "C. 增加关键路径的浮动时间以减少监管要求的影响。",
+      "D. 评估实施潜在监管要求对项目的影响。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理被告知一项可能影响项目进度的新监管要求。项目经理应该首先做什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 659,
+    "question_en": "A project manager noticed that a talented team member remains passive and quiet during project meetings with the larger project team and other stakeholders. The team member interacts with the projectmanager quite well during one-on-one interactions.What should the project manager do?",
+    "question_cn": "项目经理注意到一名有才华的团队成员在大型项目团队和其他相关方会议中保持被动和沉默。该团队成员在一对一互动中与项目经理交流良好。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 表扬健谈的团队成员的贡献以鼓励沉默的团队成员发言。",
+      "B. 在大型团队会议中分享沉默团队成员在一对一中给出的反馈。",
+      "C. 采取放任态度，给沉默的团队成员时间鼓起勇气发言。",
+      "D. 鼓励沉默的团队成员在团队会议中积极参与。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理注意到一名有才华的团队成员在大型项目团队和其他相关方会议中保持被动和沉默。该团队成员在一对一互动中与项目经理交流良好。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 660,
+    "question_en": "After the solution design of a project was approved, the sponsor expresses the need for a new requirement.&nbsp;How should the project manager proceed?",
+    "question_cn": "在项目方案设计获批后，发起人表达了新需求的需要。项目经理应如何推进？",
+    "options_cn": [
+      "A. 提出变更请求，包含所有影响范围、进度和质量的需求。",
+      "B. 在项目进入执行阶段前将需求添加到项目范围。",
+      "C. 要求项目团队重新设计方案设计以包含新需求。",
+      "D. 要求发起人在下一次更新中包含此需求，因为方案设计已获批。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在项目方案设计获批后，发起人表达了新需求的需要。项目经理应如何推进？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 661,
+    "question_en": "In a multidisciplinary project, an influential stakeholder requested an additional service.&nbsp;What should the project manager do?",
+    "question_cn": "在一个多学科项目中，一位有影响力的相关方请求了额外服务。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 启动变更控制流程并与所有相关方沟通。",
+      "B. 审查收益登记册并将请求传达给所有相关方。",
+      "C. 与相关方合作根据可用资源提出最佳前进方式。",
+      "D. 将此请求传达给所有相关方，并请他们与项目发起人解决问题。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在一个多学科项目中，一位有影响力的相关方请求了额外服务。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 662,
+    "question_en": "A sponsor is worried about the approach that the project manager selected because, by law, the project requires a lot of documentation. The sponsor thinks that an agile approach will not ensure compliance ofthe project objective. As a result, the sponsor thinks that a predictive approach is more appropriate.What should the project manager say to the sponsor?",
+    "question_cn": "发起人担心项目经理选择的方法，因为根据法律，项目需要大量文档。发起人认为敏捷方法无法确保项目目标的合规性。因此，发起人认为预测型方法更合适。项目经理应该对发起人说什么？",
+    "options_cn": [
+      "A. 将规划一个特殊迭代来充分记录所有必需信息并确保项目合规。",
+      "B. 敏捷方法通常不需要详尽文档，而是交付可用产品。",
+      "C. 敏捷方法将为业务带来价值，如果需要文档也会适当记录。",
+      "D. 可以实施混合方法，按法律要求在需要详细记录的地方适当记录。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“发起人担心项目经理选择的方法，因为根据法律，项目需要大量文档。发起人认为敏捷方法无法确保项目目标的合规性。因此，发起人认为预测型方法更合适。项目经理应该对发起人”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 663,
+    "question_en": "A project manager is implementing a paperless solution for the company. Part of the deliverables are the scanning of historical paper records and then using the solution going forward. The company has someslow-performing but expensive scanners in place. The IT department recommends purchasing a new set of scanners to support the project.How should the project manager proceed with the new scanner request?",
+    "question_cn": "项目经理正在为公司实施无纸化解决方案。部分交付成果是扫描历史纸质记录，然后使用解决方案。公司有一些性能较差但昂贵的扫描仪。IT部门建议购买一套新扫描仪来支持项目。项目经理应如何处理新扫描仪请求？",
+    "options_cn": [
+      "A. 进行成本效益分析并向项目发起人提出建议。",
+      "B. 征求项目发起人的建议和偏好，因为这会影响最终项目成本。",
+      "C. 购买新扫描仪，因为当前扫描仪太旧无法扫描大量文档。",
+      "D. 对新扫描仪进行成本效益分析然后购买。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在为公司实施无纸化解决方案。部分交付成果是扫描历史纸质记录，然后使用解决方案。公司有一些性能较差但昂贵的扫描仪。IT部门建议购买一套新扫描仪来支持项目”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 664,
+    "question_en": "A project activity has been stalled for days due to a disagreement between team members.&nbsp;What should the project manager do next?",
+    "question_cn": "一个项目活动因团队成员之间的分歧已停滞数天。项目经理接下来应该怎么做？",
+    "options_cn": [
+      "A. 不顾问题指示开始停滞的活动。",
+      "B. 与团队合作了解分歧的原因。",
+      "C. 为团队做出决定并继续项目。",
+      "D. 向人力资源(HR)报告分歧让他们解决。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目活动因团队成员之间的分歧已停滞数天。项目经理接下来应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 665,
+    "question_en": "A project manager works for an organization that intends to begin using agile delivery, but there is a lack of support from some business units. The project manager needs to address the lack of trust in agile.What should the project manager recommend?",
+    "question_cn": "项目经理所在的组织打算开始使用敏捷交付，但一些业务部门缺乏支持。项目经理需要解决对敏捷缺乏信任的问题。项目经理应推荐什么？",
+    "options_cn": [
+      "A. 雇佣承包商团队进行敏捷项目交付。",
+      "B. 为项目实施并建立敏捷框架。",
+      "C. 为敏捷项目交付定义详细工作说明。",
+      "D. 为敏捷试点项目协商特殊安排。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理所在的组织打算开始使用敏捷交付，但一些业务部门缺乏支持。项目经理需要解决对敏捷缺乏信任的问题。项目经理应推荐什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 666,
+    "question_en": "Anew project needs to be kicked off in an organization that has regulatory requirements defined in their organizational governance process.&nbsp;How should the project manager define the project governance?",
+    "question_cn": "一个新项目需要在一个组织治理流程中定义了监管要求的组织中启动。项目经理应如何定义项目治理？",
+    "options_cn": [
+      "A. 更新一些监管要求以适应项目治理。",
+      "B. 更新项目治理以包含当前监管要求。",
+      "C. 定制所有监管要求以适应特定项目治理。",
+      "D. 询问PMO是否可以忽略监管要求。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个新项目需要在一个组织治理流程中定义了监管要求的组织中启动。项目经理应如何定义项目治理？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 667,
+    "question_en": "A project manager is leading a project that is in the planning phase. The project team is globally dispersed and very diverse.What should the project manager do next?",
+    "question_cn": "项目经理正在领导一个处于规划阶段的项目。项目团队全球分布且非常多元。项目经理接下来应该怎么做？",
+    "options_cn": [
+      "A. 了解团队成员的文化差异。",
+      "B. 征求团队对定义基本规则的意见。",
+      "C. 使用物理工作空间让团队高效协作。",
+      "D. 准备冲突管理计划以处理团队沟通不畅。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在领导一个处于规划阶段的项目。项目团队全球分布且非常多元。项目经理接下来应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 668,
+    "question_en": "A change request has been approved and requires an update to the project budget. The project manager must implement the changes to the cost baseline.After the new cost baseline is defined,&nbsp;What level should the project manager monitor the project cost variance for the rest of the project?",
+    "question_cn": "一个变更请求已获批准，需要更新项目预算。项目经理必须实施成本基线的变更。新成本基线定义后，项目经理应在什么级别监控剩余项目的成本偏差？",
+    "options_cn": [
+      "A. 项目进度中的里程碑级别",
+      "B. 工作分解结构(WBS)工作包级别",
+      "C. 工作分解结构(WBS)控制账户级别",
+      "D. 单个项目团队成员级别"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个变更请求已获批准，需要更新项目预算。项目经理必须实施成本基线的变更。新成本基线定义后，项目经理应在什么级别监控剩余项目的成本偏差？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 669,
+    "question_en": "A new project is in the planning stage and it has a large team of cross-functional stakeholders. The project's time lines are starting to get delayed because of stakeholder disagreements about the project scope.What should the project manager do to resolve the situation?",
+    "question_cn": "一个新项目处于规划阶段，有一个庞大的跨职能相关方团队。由于相关方对项目范围的分歧，项目时间线开始延迟。项目经理应如何解决这种情况？",
+    "options_cn": [
+      "A. 组织工作坊审查期望和需求。",
+      "B. 移除作为冲突源的范围需求。",
+      "C. 指定调解人帮助相关方达成一致。",
+      "D. 要求项目发起人移除有分歧的相关方。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个新项目处于规划阶段，有一个庞大的跨职能相关方团队。由于相关方对项目范围的分歧，项目时间线开始延迟。项目经理应如何解决这种情况？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 670,
+    "question_en": "A project is becoming more challenging because they are dealing with priority changes.&nbsp;What should the project manager do to demonstrate the value of the project?",
+    "question_cn": "一个项目因面临优先级变化而变得更具有挑战性。项目经理应如何展示项目的价值？",
+    "options_cn": [
+      "A. 为交付成果提交经常性的相关方报告。",
+      "B. 仅聚焦于高价值功能的实施。",
+      "C. 确保文化聚焦于客户满意度。",
+      "D. 建立健壮的分层治理模型。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目因面临优先级变化而变得更具有挑战性。项目经理应如何展示项目的价值？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 671,
+    "question_en": "A team member has escalated an issue to the project manager, stating that they have done their part of the job. Their concern is that there is still no response from the other party in the service level agreement(SLA). The team member is eager to find a resolution for the reported issue.What should the project manager advise the team member to do to ensure that the project escalation mechanism is effective?",
+    "question_cn": "一名团队成员向项目经理上报了一个问题，表示他们已经完成了自己的工作。他们担心服务级别协议(SLA)的另一方仍然没有回应。该团队成员渴望为报告的问题找到解决方案。项目经理应建议该团队成员如何确保项目升级机制有效？",
+    "options_cn": [
+      "A. 升级到对方管理层并通知指导委员会。",
+      "B. 审查已建立的项目升级流程并采取适当行动。",
+      "C. 联系同级经理了解类似升级情况并遵循过往经验。",
+      "D. 通过召开电话会议让所有相关方参与升级。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一名团队成员向项目经理上报了一个问题，表示他们已经完成了自己的工作。他们担心服务级别协议(SLA)的另一方仍然没有回应。该团队成员渴望为报告的问题找到解决方案。”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 672,
+    "question_en": "In a new project, the project manager receives information forecasting that the company will realize a large profit and good performance. The client requests that the project manager help them produceadditional products, which they missed in the initial scope of work.What should the project manager do next?",
+    "question_cn": "在一个新项目中，项目经理收到预测公司将实现大额利润和良好绩效的信息。客户请求项目经理帮助他们生产在初始工作范围中遗漏的额外产品。项目经理接下来应该怎么做？",
+    "options_cn": [
+      "A. 建议客户向变更控制委员会(CCB)提出请求。",
+      "B. 要求客户审查工作范围以包含额外产品，因为这是他们的错误。",
+      "C. 考虑客户的诉求并进行变更，因为项目是盈利的。",
+      "D. 分析额外产品的影响并向变更控制委员会(CCB)提交变更请求供审查。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在一个新项目中，项目经理收到预测公司将实现大额利润和良好绩效的信息。客户请求项目经理帮助他们生产在初始工作范围中遗漏的额外产品。项目经理接下来应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 673,
+    "question_en": "A cyberattack was launched against the company. The project manager has managed a similar attack before and was assigned to mitigate the impact. However, management has delayed making a responsedecision and the stakeholders are anxious and agitated.What should the project manager do while waiting for management to decide?",
+    "question_cn": "公司遭到网络攻击。项目经理之前管理过类似攻击，被指派减轻影响。然而，管理层延迟做出响应决策，相关方焦虑不安。在等待管理层决定期间项目经理应该怎么做？",
+    "options_cn": [
+      "A. 倾听所有相关方的建议。",
+      "B. 用所有感知到的影响更新问题日志。",
+      "C. 审查风险日志并实施缓解计划。",
+      "D. 建议相关方遵循建议。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“公司遭到网络攻击。项目经理之前管理过类似攻击，被指派减轻影响。然而，管理层延迟做出响应决策，相关方焦虑不安。在等待管理层决定期间项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 674,
+    "question_en": "For the second time in a week, one of the team members failed to deliver their assigned work. As a result, it is impossible for the team to achieve their agreed-upon target.What should the project manager do?",
+    "question_cn": "一周内第二次，一名团队成员未能交付其分配的工作。因此，团队无法达成商定的目标。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 审查项目团队的绩效水平并讨论改进领域。",
+      "B. 坚持该团队成员维持商定的产出率以保持截止日期。",
+      "C. 寻找具有相同技能和可用性的替代人员。",
+      "D. 与该团队成员讨论问题以识别根本原因并努力解决。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一周内第二次，一名团队成员未能交付其分配的工作。因此，团队无法达成商定的目标。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 675,
+    "question_en": "A project is starting its first iteration out of six. During one of the daily meetings, the project manager realized that one of the team members does not have experience working in agile environments.What should the project manager do?",
+    "question_cn": "一个项目正在开始六个迭代中的第一个。在一次每日会议中，项目经理意识到一名团队成员没有在敏捷环境中工作的经验。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 要求增加团队能力以按时完成。",
+      "B. 向发起人请求额外预算用于培训。",
+      "C. 给该团队成员一些时间学习敏捷实践。",
+      "D. 指派敏捷导师并遵循培训流程。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目正在开始六个迭代中的第一个。在一次每日会议中，项目经理意识到一名团队成员没有在敏捷环境中工作的经验。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 676,
+    "question_en": "A project team is struggling to meet the project deadline due to a reoccurring conflict between two team members.&nbsp;What should the project manager do?",
+    "question_cn": "项目团队因两名团队成员之间反复发生的冲突而难以达成项目截止日期。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 让团队集体为他们的行为负责。",
+      "B. 引入培训课程提高团队绩效。",
+      "C. 探索重新调整团队的可能性。",
+      "D. 根据需要安排团队建设活动。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目团队因两名团队成员之间反复发生的冲突而难以达成项目截止日期。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 677,
+    "question_en": "Amajor initiative is halfway through execution when the project manager receives a communication that the project's executive level sponsor will be leaving the project.&nbsp;What should the project manager donext?",
+    "question_cn": "一个重大项目执行过半，项目经理收到项目执行级发起人将离开项目的通知。项目经理接下来应该怎么做？",
+    "options_cn": [
+      "A. 联系项目发起人了解更多信息。",
+      "B. 用新披露的信息更新风险日志。",
+      "C. 安排团队会议讨论后续步骤。",
+      "D. 将其作为条目添加到问题日志并重新排优先级。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个重大项目执行过半，项目经理收到项目执行级发起人将离开项目的通知。项目经理接下来应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 678,
+    "question_en": "During the fourth sprint, a project manager noticed that none of the customer representatives have participated in any of the sprints. The team told the project manager that they had a prototype ready.What should the project manager do next?",
+    "question_cn": "在第四个迭代中，项目经理注意到没有客户代表参加过任何迭代。团队告诉项目经理他们已经准备好原型。项目经理接下来应该怎么做？",
+    "options_cn": [
+      "A. 联系客户确认他们收到了在制品(WIP)的更新。",
+      "B. 向质量保证(QA)团队做关于功能的演示。",
+      "C. 告诉团队创建原型手册为最终用户提供指导。",
+      "D. 邀请客户代表参加审查会议与团队一起审查原型。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在第四个迭代中，项目经理注意到没有客户代表参加过任何迭代。团队告诉项目经理他们已经准备好原型。项目经理接下来应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 679,
+    "question_en": "One of the project stakeholders identified a new functionality that can deliver significant business value. They are recommending that the new functionality be part of the minimum viable product (MVP). Theproject is delivered using an agile approach, endorsed by the project management office (PMO).What should the project lead do?",
+    "question_cn": "一位项目相关方识别出一个可以交付显著业务价值的新功能。他们建议将新功能作为最小可行产品(MVP)的一部分。项目使用经过PMO认可的敏捷方法交付。项目负责人应该怎么做？",
+    "options_cn": [
+      "A. 将新功能包含在第一个发布中。",
+      "B. 为下一次迭代规划创建产品待办项。",
+      "C. 拒绝变更因为MVP已经规划好。",
+      "D. 遵循PMO的标准变更管理流程。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一位项目相关方识别出一个可以交付显著业务价值的新功能。他们建议将新功能作为最小可行产品(MVP)的一部分。项目使用经过PMO认可的敏捷方法交付。项目负责人应该怎”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 680,
+    "question_en": "A group of project managers who are in charge of different deliverables for the program have assembled to work on dependency issues. After satisfying the dependencies, the project managers reported theirsolutions to the program manager.What was being established in this process?",
+    "question_cn": "一组负责项目群不同交付成果的项目经理聚集在一起处理依赖问题。满足依赖后，项目经理们向项目群经理报告了他们的解决方案。在这个过程中建立了什么？",
+    "options_cn": [
+      "A. 成员间协作集成项目计划的信任",
+      "B. 向团队成员委派决策责任",
+      "C. 管理项目复杂性的项目群治理执行",
+      "D. 项目群组件级别的复杂依赖关系"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一组负责项目群不同交付成果的项目经理聚集在一起处理依赖问题。满足依赖后，项目经理们向项目群经理报告了他们的解决方案。在这个过程中建立了什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 681,
+    "question_en": "A project manager is leading a project that is kicking off next month. The project manager realizes that there are many stakeholders that need updates on different aspects of the project at differentfrequencies.What should the project manager do first to ensure each stakeholder has the information they need?",
+    "question_cn": "项目经理正在领导下个月启动的项目。项目经理意识到有许多相关方需要以不同频率获得项目不同方面的更新。项目经理应首先做什么以确保每个相关方获得所需信息？",
+    "options_cn": [
+      "A. 与每个相关方沟通确定他们与项目相关的信息需求。",
+      "B. 基于相关方及其沟通需求创建RACI图表。",
+      "C. 确定在需要沟通时最适当的机制。",
+      "D. 制定反映相关方社区需求的沟通管理计划。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在领导下个月启动的项目。项目经理意识到有许多相关方需要以不同频率获得项目不同方面的更新。项目经理应首先做什么以确保每个相关方获得所需信息？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 682,
+    "question_en": "Due to component shortages, a project team is facing issues moving forward with the release of three products that are needed to complete a project. The project has a high level of urgency. The companyneeds to have something in the market soon as a contingency for a competitive threat.How should the project manager handle the situation?",
+    "question_cn": "由于组件短缺，项目团队在推进完成项目所需的三个产品的发布时面临问题。项目紧迫性高。公司需要尽快在市场上推出产品作为竞争威胁的应急措施。项目经理应如何处理这种情况？",
+    "options_cn": [
+      "A. 专注于构建不依赖组件的产品部分。",
+      "B. 识别并发布一个对组件依赖最少的产品。",
+      "C. 影响销售团队定义另一个市场缓解策略。",
+      "D. 制定紧缩的进度计划来弥补问题。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“由于组件短缺，项目团队在推进完成项目所需的三个产品的发布时面临问题。项目紧迫性高。公司需要尽快在市场上推出产品作为竞争威胁的应急措施。项目经理应如何处理这种情况”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 683,
+    "question_en": "A project lead is managing a project in the execution phase. A new product owner was assigned and the project lead had their first meeting with the new product owner. During the meeting, the new productowner indicated the scope of the first release needs to be changed.What should the project lead ask the product owner to do first?",
+    "question_cn": "项目负责人在管理一个执行阶段的项目。一位新产品负责人被分配，项目负责人与新产品负责人进行了第一次会议。会议中，新产品负责人表示第一个发布的范围需要改变。项目负责人应首先要求产品负责人做什么？",
+    "options_cn": [
+      "A. 创建新的待办项并在下一次迭代回顾中讨论。",
+      "B. 创建新的待办项并在下一次迭代规划中讨论。",
+      "C. 审查新的待办项并在下一次站会中讨论。",
+      "D. 审查发布中包含的现有待办项的优先级。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目负责人在管理一个执行阶段的项目。一位新产品负责人被分配，项目负责人与新产品负责人进行了第一次会议。会议中，新产品负责人表示第一个发布的范围需要改变。项目负责”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 684,
+    "question_en": "A project manager has been managing a project for the past 12 months, which is nearing completion. The team has been receiving many change requests. The project has a schedule performance index (SPI)of 1.3 and a cost performance index (CPI) of 0.7.What should the project manager do?",
+    "question_cn": "项目经理已经管理一个项目12个月，项目接近完成。团队收到许多变更请求。项目的进度绩效指数(SPI)为1.3，成本绩效指数(CPI)为0.7。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 使用快速跟进技术使项目回到正轨。",
+      "B. 使用赶工技术缩短进度持续时间。",
+      "C. 进行影响分析并影响导致变更的因素。",
+      "D. 计算预算赤字并应用应急储备。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理已经管理一个项目12个月，项目接近完成。团队收到许多变更请求。项目的进度绩效指数(SPI)为1.3，成本绩效指数(CPI)为0.7。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 685,
+    "question_en": "A company's chief financial officer (CFO) asks the project manager to include the upgrade of their financial system in the project they are managing. This request is not in scope, will delay the project by 4months, and cause the project to exceed the allocated budget. The project manager feels the CFO will not approve any expenditure on the project if this requirement is not included.How should the project manager proceed?",
+    "question_cn": "公司的CFO要求项目经理将财务系统升级纳入他们正在管理的项目。这个请求不在范围内，将使项目延迟4个月，并导致项目超出分配预算。项目经理觉得如果不包含这个需求，CFO将不会批准项目上的任何支出。项目经理应如何推进？",
+    "options_cn": [
+      "A. 将CFO的需求通知项目发起人并呈现包含该请求的影响。",
+      "B. 包含该需求因为不批准支出项目将无法继续。",
+      "C. 发送邮件给CFO说明升级无法在项目中容纳。",
+      "D. 提交变更请求更新项目进度、范围和预算。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“公司的CFO要求项目经理将财务系统升级纳入他们正在管理的项目。这个请求不在范围内，将使项目延迟4个月，并导致项目超出分配预算。项目经理觉得如果不包含这个需求，C”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 686,
+    "question_en": "A project team is in the middle of a work package that is progressing as planned. Every member of the team receives the same email. It says that business conditions have changed, and a key deliverable maynot be needed. The current work package is a part of the feature.What should the team leader do?",
+    "question_cn": "项目团队正在按计划推进一个工作包。每个团队成员收到了同样的邮件，说业务条件已变化，关键交付成果可能不再需要。当前工作包是该功能的一部分。团队负责人应该怎么做？",
+    "options_cn": [
+      "A. 通过缩减当前工作来快速跟进另一个工作包。",
+      "B. 暂停当前工作包并评估下一个。",
+      "C. 向风险日志添加风险并继续工作。",
+      "D. 立即停止工作直到有进一步指导。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目团队正在按计划推进一个工作包。每个团队成员收到了同样的邮件，说业务条件已变化，关键交付成果可能不再需要。当前工作包是该功能的一部分。团队负责人应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 687,
+    "question_en": "During financial planning, a project manager discovers that funding will not be available until sometime after the required date agreed upon with the supplier.&nbsp;What should the project manager do?",
+    "question_cn": "在财务规划期间，项目经理发现资金在与供应商商定的日期之后才能到位。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 向发起人解释情况并请求资金到位。",
+      "B. 修改工作分解结构(WBS)推迟不必要的工作。",
+      "C. 审查资源分解结构(RBS)并识别可能的成本节省。",
+      "D. 审查网络图并修改自由决定的依赖关系。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在财务规划期间，项目经理发现资金在与供应商商定的日期之后才能到位。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 688,
+    "question_en": "A supplier that the company has used for years has trouble accepting the new terms of an agile contract. They do not understand the terms in the contract and feel they should not have to sign it because theyhave had a long relationship with the company.Which action should the project manager take?",
+    "question_cn": "一家合作多年的供应商难以接受敏捷合同的新条款。他们不理解合同中的条款，觉得不应该签署，因为他们与公司有长期关系。项目经理应采取什么行动？",
+    "options_cn": [
+      "A. 培训供应商敏捷方法以帮助他们理解合同。",
+      "B. 更改合同条款和条件以避免失去供应商。",
+      "C. 询问团队在找到可用供应商之前是否可以完成工作。",
+      "D. 发布招标书(RFP)寻找有敏捷经验的新供应商。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一家合作多年的供应商难以接受敏捷合同的新条款。他们不理解合同中的条款，觉得不应该签署，因为他们与公司有长期关系。项目经理应采取什么行动？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 689,
+    "question_en": "In a review meeting, the senior executives of the organization let the project manager know that some of the stakeholders do not feel that their needs are being addressed.&nbsp;What should the project managerdo?",
+    "question_cn": "在审查会议中，组织的高级主管让项目经理知道一些相关方觉得他们的需求没有被处理。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 识别那些相关方，与他们会面了解他们的顾虑并规划前进道路。",
+      "B. 与产品负责人评估产品待办列表，优先处理覆盖相关方需求的项目。",
+      "C. 将问题上报给项目发起人和产品负责人让他们讨论。",
+      "D. 更新风险管理计划记录识别的风险并确定缓解计划。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在审查会议中，组织的高级主管让项目经理知道一些相关方觉得他们的需求没有被处理。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 690,
+    "question_en": "A junior developer recently completed a training course. After the daily Scrum, the junior developer approached the project manager, requesting to help the team address some concerns raised by the productowner.What should the project manager do?",
+    "question_cn": "一名初级开发人员最近完成了一个培训课程。每日Scrum后，初级开发人员找到项目经理，请求帮助团队处理产品负责人提出的一些顾虑。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 要求开发人员与一位高级开发人员讨论他们的想法。",
+      "B. 要求开发人员记录他们的想法然后与产品负责人讨论。",
+      "C. 安排额外的回顾并要求开发人员展示他们的想法。",
+      "D. 安排非计划的迭代审查会议并要求开发人员展示他们的想法。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一名初级开发人员最近完成了一个培训课程。每日Scrum后，初级开发人员找到项目经理，请求帮助团队处理产品负责人提出的一些顾虑。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 691,
+    "question_en": "A project is behind schedule on several tasks. The project sponsor has asked the project manager to ensure that several key stakeholders receive specialized training.What should the project manager do?",
+    "question_cn": "一个项目在几个任务上进度落后。项目发起人要求项目经理确保几位关键相关方接受专业培训。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 要求每个相关方签署确认参加培训的文件，并创建所学内容的检查清单。",
+      "B. 将培训分成多个活动以便信息更好保留，然后让每个相关方签署参与文件。",
+      "C. 设计培训检查清单并让相关方在培训结束前互相审查检查清单。",
+      "D. 创建培训检查清单然后在下次团队会议中培训后进行审查。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目在几个任务上进度落后。项目发起人要求项目经理确保几位关键相关方接受专业培训。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 692,
+    "question_en": "A project lead is managing a construction project in an isolated location. There have been delays due to difficult working conditions, which include team sickness and absences.How should the project lead manage those issues to get the project back on track?",
+    "question_cn": "项目负责人正在管理一个偏远地区的建设项目。由于困难的工作条件（包括团队疾病和缺勤）出现了延迟。项目负责人应如何管理这些问题使项目回到正轨？",
+    "options_cn": [
+      "A. 识别问题的原因以找到合适的解决方案。",
+      "B. 审查项目范围以简化并缩短项目持续时间。",
+      "C. 请求额外预算因为项目结束将被延迟。",
+      "D. 要求HR寻找替代团队成员的人选。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目负责人正在管理一个偏远地区的建设项目。由于困难的工作条件（包括团队疾病和缺勤）出现了延迟。项目负责人应如何管理这些问题使项目回到正轨？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 693,
+    "question_en": "A project manager is leading a project to build an extension of a production line. The factory manager, who is a key stakeholder and in support of the project, has delegated the deputy manager to join theproject team because of the numerous operation objectives in the factory. The deputy manager expressed very negative comments about this project in meetings.What should the project manager do?",
+    "question_cn": "项目经理正在领导一个建设生产线扩建的项目。作为关键相关方且支持项目的工厂经理，由于工厂有众多运营目标，委派了副经理加入项目团队。副经理在会议中对项目发表了非常负面的评论。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 向工厂经理报告，确保副经理的评论与工厂经理的立场一致。",
+      "B. 安排与工厂经理和副经理的会议讨论任何意见分歧。",
+      "C. 将副经理列为关键相关方并向工厂经理和副经理发送项目更新。",
+      "D. 向副经理重申所有最终决定将由工厂经理做出。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理正在领导一个建设生产线扩建的项目。作为关键相关方且支持项目的工厂经理，由于工厂有众多运营目标，委派了副经理加入项目团队。副经理在会议中对项目发表了非常负”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 694,
+    "question_en": "A project owner is also the functional lead for one of the countries in a global rollout, and is withholding information necessary to complete the project. The rest of the project team feels frustrated and is losing.What should the project manager do?",
+    "question_cn": "项目负责人也是全球推广中一个国家的职能负责人，正在保留完成项目所需的信息。项目团队其他成员感到沮丧并失去动力。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 与项目团队审查组织过程资产(OPA)。",
+      "B. 与项目负责人沟通解决沟通挑战。",
+      "C. 与项目发起人会面要求指派新的项目负责人。",
+      "D. 要求团队成员在下一次项目会议中分享他们的挫折。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目负责人也是全球推广中一个国家的职能负责人，正在保留完成项目所需的信息。项目团队其他成员感到沮丧并失去动力。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 695,
+    "question_en": "A project is starting its first iteration out of eight. During planning, the compliance key user asks to include all the requirements in the project backlog. The team realizes that there is not enough time to deliver allof the requirements.What should the project manager do?",
+    "question_cn": "一个项目正在开始八个迭代中的第一个。在规划期间，合规关键用户要求将所有需求包含在项目待办列表中。团队意识到没有足够时间交付所有需求。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 请求项目延期以包含所有需求。",
+      "B. 邀请相关方审查项目待办列表的优先级排序。",
+      "C. 要求增加团队能力以包含所有需求。",
+      "D. 更新问题日志并上报给项目发起人。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目正在开始八个迭代中的第一个。在规划期间，合规关键用户要求将所有需求包含在项目待办列表中。团队意识到没有足够时间交付所有需求。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 696,
+    "question_en": "A project has obtained all of the necessary legal requirements and policies from the local government. During the execution phase, the product owner is informed that a new law impacting the projectdeliverables will be published within two weeks.What should the project lead do?",
+    "question_cn": "项目已获得所有必要的法律要求和当地政府政策。在执行阶段，产品负责人被告知一项影响项目交付成果的新法律将在两周内发布。项目负责人应该怎么做？",
+    "options_cn": [
+      "A. 制定更多资源的变更请求并更新项目预算和进度。",
+      "B. 要求内部法务部门评估是否可以在内部管理该监管法律。",
+      "C. 审查产品待办项以评估对范围的影响并相应优先排序。",
+      "D. 与团队合作制定对项目预算无额外影响的替代方案。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目已获得所有必要的法律要求和当地政府政策。在执行阶段，产品负责人被告知一项影响项目交付成果的新法律将在两周内发布。项目负责人应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 697,
+    "question_en": "During a review session, the project manager received conflicting feedback from cross-functional team members, indicating an inadequate understanding of the project scope. One of the reports stated that theproject has been completed and the other stated otherwise.What should the project manager do before the next review session?",
+    "question_cn": "在审查会议中，项目经理收到跨职能团队成员的矛盾反馈，表明对项目范围的理解不足。一份报告说项目已完成，另一份说未完成。项目经理在下次审查会议前应该做什么？",
+    "options_cn": [
+      "A. 确保所有团队活动可见并已完成。",
+      "B. 确保所有团队成员参考团队的燃尽图。",
+      "C. 将管理团队状态报告的责任分配给一名团队成员。",
+      "D. 要求整个团队参加每日会议以对齐理解。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在审查会议中，项目经理收到跨职能团队成员的矛盾反馈，表明对项目范围的理解不足。一份报告说项目已完成，另一份说未完成。项目经理在下次审查会议前应该做什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 698,
+    "question_en": "A project manager for a software development project has asked a developer to work with the quality assurance (QA) team to review functionality. The developer claims to be busy and does not want to take ontasks related to QA.What should the project manager do first?",
+    "question_cn": "一个软件开发项目的项目经理要求一名开发人员与质量保证(QA)团队合作审查功能。开发人员声称很忙，不想承担与QA相关的任务。项目经理应该首先做什么？",
+    "options_cn": [
+      "A. 与软件开发人员会面评估任务。",
+      "B. 将软件开发人员从项目移除。",
+      "C. 将任务重新分配给另一个资源。",
+      "D. 外包专家或顾问来完成这些任务。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个软件开发项目的项目经理要求一名开发人员与质量保证(QA)团队合作审查功能。开发人员声称很忙，不想承担与QA相关的任务。项目经理应该首先做什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 699,
+    "question_en": "During a retrospective meeting, while reviewing the budget of an upcoming sprint, a team member disagrees with the figures in the budget. What should the project manager do?",
+    "question_cn": "在回顾会议中审查即将到来迭代的预算时，一名团队成员不同意预算中的数字。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 要求该团队成员进一步阐述他们的顾虑。",
+      "B. 安排单独的团队会议讨论该问题。",
+      "C. 在回顾会议后跟进该团队成员。",
+      "D. 让该团队成员通过邮件向团队发送详细信息。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在回顾会议中审查即将到来迭代的预算时，一名团队成员不同意预算中的数字。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 700,
+    "question_en": "A project is nearing completion when the project manager realized that two of the critical devices were changed for a similar model, which were not the devices that were originally planned. As a result, the costvariance (CV) dropped.What is the most likely reason for this?",
+    "question_cn": "一个项目接近完成，项目经理意识到两个关键设备被更换为类似型号，不是原先计划的设备。因此成本偏差(CV)下降。最可能的原因是什么？",
+    "options_cn": [
+      "A. 项目范围定义不清",
+      "B. 项目相关方识别错误",
+      "C. 新设备的成本影响",
+      "D. 未能将设备变更纳入风险登记册"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个项目接近完成，项目经理意识到两个关键设备被更换为类似型号，不是原先计划的设备。因此成本偏差(CV)下降。最可能的原因是什么？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 701,
+    "question_en": "After taking a project over from another project manager, the new project manager discovers that there are no records on team performance. Which of the following steps should the project manager performfirst?",
+    "question_cn": "从另一位项目经理接管项目后，新项目经理发现没有团队绩效记录。项目经理应首先执行以下哪一步？",
+    "options_cn": [
+      "A. 从之前项目研究团队绩效。",
+      "B. 向高层管理报告缺失团队绩效数据。",
+      "C. 根据关键绩效指标(KPI)评估团队成员绩效。",
+      "D. 与核心团队成员讨论评估团队绩效。"
+    ],
+    "answer": "C",
+    "explanation": "正确答案：C。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“从另一位项目经理接管项目后，新项目经理发现没有团队绩效记录。项目经理应首先执行以下哪一步？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 702,
+    "question_en": "A project is continuously overlapping phases. Due to a recent human error, the team, which is made up of senior members, is experiencing distrust issues from other departments and lacking initiative. This isimpacting overall performance and putting the project objectives at risk.What should the project manager do when executing the next sprint?",
+    "question_cn": "项目持续重叠阶段。由于最近的人为错误，由高级成员组成的团队正在经历来自其他部门的不信任问题并缺乏主动性。这影响整体绩效并使项目目标面临风险。项目经理执行下一个迭代时应该怎么做？",
+    "options_cn": [
+      "A. 解释高层目标并要求团队成员围绕任务自组织以满足目标。",
+      "B. 请求异地团队建设活动并在任务周围部署激励计划。",
+      "C. 识别表现不佳者并要求其职能经理指派导师。",
+      "D. 辅导那些对错误负责的人，让整个团队理解他们不为此负责。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目持续重叠阶段。由于最近的人为错误，由高级成员组成的团队正在经历来自其他部门的不信任问题并缺乏主动性。这影响整体绩效并使项目目标面临风险。项目经理执行下一个迭”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 703,
+    "question_en": "During a design workshop, the engineers ask the project manager about the safety prerequisites for the new product's operating procedures. What should the project manager do?",
+    "question_cn": "在设计工作坊中，工程师向项目经理询问新产品操作规程的安全先决条件。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 向团队提供企业环境因素(EEF)。",
+      "B. 查看类似项目的经验教训文档。",
+      "C. 聘请专业工程师支持设计团队。",
+      "D. 与类似站点进行对标比较合规约束。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在设计工作坊中，工程师向项目经理询问新产品操作规程的安全先决条件。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 704,
+    "question_en": "A project manager has been newly assigned to an existing project. The project manager noted that the input from a business unit, which is critical to the success of the project, was not included in any projectassets. Instead, there were many complaints about the project's operational results and the alignment with solutions affected by the business unit's operations.What action should the project manager take?",
+    "question_cn": "项目经理新被分配到现有项目。项目经理注意到一个对项目成功至关重要的业务部门的输入未包含在任何项目资产中。相反，有许多关于项目运营结果以及与业务部门运营影响的解决方案对齐的投诉。项目经理应采取什么行动？",
+    "options_cn": [
+      "A. 确定对新目标请求的变更应对策略。",
+      "B. 优化需求、期望和项目目标之间的一致性。",
+      "C. 验证项目需求信息是否最新。",
+      "D. 确定项目合规的程度。"
+    ],
+    "answer": "B",
+    "explanation": "正确答案：B。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目经理新被分配到现有项目。项目经理注意到一个对项目成功至关重要的业务部门的输入未包含在任何项目资产中。相反，有许多关于项目运营结果以及与业务部门运营影响的解决”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 705,
+    "question_en": "A system development project is underway. The client has complained about the lack of progress during every project meeting, which has also frustrated the project team. At the request of the client, the projectmanager was replaced.What should the new project manager do to satisfy the client and help the team?",
+    "question_cn": "一个系统开发项目正在进行中。客户在每次项目会议中都抱怨进展不足，这也让项目团队感到沮丧。应客户要求，项目经理被更换。新项目经理应如何满足客户并帮助团队？",
+    "options_cn": [
+      "A. 与客户会面讨论每个决策点。",
+      "B. 与客户会面讨论并商定跟踪收益的衡量系统。",
+      "C. 审查并更新沟通管理计划。",
+      "D. 与项目团队会面讨论、审查并理解客户需求。"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“一个系统开发项目正在进行中。客户在每次项目会议中都抱怨进展不足，这也让项目团队感到沮丧。应客户要求，项目经理被更换。新项目经理应如何满足客户并帮助团队？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 706,
+    "question_en": "A project team is working on a company restructure that involves team member rotation. There is a concern about how to execute the project within the schedule based on all of the new team members.What should the project manager do?",
+    "question_cn": "项目团队正在进行涉及团队成员轮换的公司重组。对于如何基于所有新团队成员按进度执行项目存在担忧。项目经理应该怎么做？",
+    "options_cn": [
+      "A. 要求团队分析影响并为项目变更请求制定新进度计划。",
+      "B. 告诉新团队进度不能改变并鼓励他们完成项目。",
+      "C. 召开团队对齐会议讨论剩余工作并与团队达成共识。",
+      "D. 与项目发起人讨论问题并告知项目可能会延迟。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“项目团队正在进行涉及团队成员轮换的公司重组。对于如何基于所有新团队成员按进度执行项目存在担忧。项目经理应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 707,
+    "question_en": "After releasing the first deliverable of the project, one of the impacted departments refused to use the system because they believe that it adds more work. What could the project manager have done to preventthis?",
+    "question_cn": "在发布项目第一个交付成果后，一个受影响的部门拒绝使用该系统，因为他们认为它增加了更多工作。项目经理本可以做什么来防止这种情况？",
+    "options_cn": [
+      "A. 审查组织标准政策",
+      "B. 创建升级计划",
+      "C. 部署用户调查",
+      "D. 进行相关方分析"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“在发布项目第一个交付成果后，一个受影响的部门拒绝使用该系统，因为他们认为它增加了更多工作。项目经理本可以做什么来防止这种情况？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 708,
+    "question_en": "A project is at risk of going over budget due to the uncertainty of the material cost due to changes in market conditions. What analysis should the project manager conduct?",
+    "question_cn": "由于市场条件变化导致材料成本不确定性，一个项目面临超预算风险。项目经理应进行什么分析？",
+    "options_cn": [
+      "A. 储备分析",
+      "B. 质量成本(COQ)分析",
+      "C. 挣值分析(EVA)",
+      "D. 趋势分析"
+    ],
+    "answer": "D",
+    "explanation": "正确答案：D。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“由于市场条件变化导致材料成本不确定性，一个项目面临超预算风险。项目经理应进行什么分析？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  },
+  {
+    "id": 709,
+    "question_en": "A newly hired project manager has recommended an industry-standard project management information system (PMIS) for a project currently using an in-house, ad hoc communication and antiquated PMISsystem. What should the project manager do next?",
+    "question_cn": "新聘请的项目经理为当前使用内部临时沟通和过时PMIS系统的项目推荐了行业标准的项目管理信息系统(PMIS)。项目经理接下来应该怎么做？",
+    "options_cn": [
+      "A. 创建PMIS的变更请求并通知发起人。",
+      "B. 为相关方安排利用新PMIS的培训课程。",
+      "C. 继续使用现有PMIS并记录缺陷和风险。",
+      "D. 启动订购新PMIS系统的流程并通知采购。"
+    ],
+    "answer": "A",
+    "explanation": "正确答案：A。解析：本题考查项目管理中的情境判断与最佳实践应用。根据题干“新聘请的项目经理为当前使用内部临时沟通和过时PMIS系统的项目推荐了行业标准的项目管理信息系统(PMIS)。项目经理接下来应该怎么做？”，项目经理应优先采取符合项目管理原则的行动。正确选项体现了主动沟通、问题分析、干系人管理、风险应对、团队协作或遵循管理流程等理念。其他选项通常存在忽略根本原因、跳过必要流程、单方面决策或未充分沟通等问题。"
+  }
+]

@@ -1,0 +1,11 @@
+# 统一文本文件使用 LF
+# *.py text eol=lf
+*.json text eol=lf
+# *.md text eol=lf
+# *.txt text eol=lf
+
+# 图片等二进制不要转换
+*.png binary
+*.jpg binary
+*.ico binary
+*.exe binary
